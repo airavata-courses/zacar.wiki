@@ -4,4 +4,5 @@
 
 The goal of our project was to provide a stand alone service for tracking packages through a variety of shipping companies in one easy to use location.
 
+### **Napkin Drawing**
 ![](http://i68.tinypic.com/35cn7mx.jpg)
