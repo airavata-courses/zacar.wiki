@@ -1,6 +1,6 @@
 # **Welcome to the Zacar Wiki!**
 
-## **Project Idea**
+# **Project Idea**
 
 The goal of our project was to provide a stand alone service for tracking packages through a variety of shipping companies in one easy to use location.
 
@@ -12,6 +12,6 @@ The goal of our project was to provide a stand alone service for tracking packag
 
 
 
-##**User Stories**
+## **User Stories**
 * Users can input up to 30 different tracking ID's across a variety of shipping companies.
 * User
