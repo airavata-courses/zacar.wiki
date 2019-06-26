@@ -14,4 +14,3 @@ The goal of our project was to provide a stand alone service for tracking packag
 
 ## **User Stories**
 * Users can input up to 30 different tracking ID's across a variety of shipping companies.
-* User
