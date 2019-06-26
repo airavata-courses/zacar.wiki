@@ -7,7 +7,6 @@ The goal of our project was to provide a stand alone service for tracking packag
 ## **Napkin Drawing**
 ![](http://i68.tinypic.com/35cn7mx.jpg)
 
-## **Architecture Design**
 
 
 
